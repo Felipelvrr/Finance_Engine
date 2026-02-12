@@ -1,0 +1,6 @@
+// Formato: id,tipo,valor,categoria
+
+1,Receita,2500.00,Salario
+2,Despesa,150.00,Internet
+3,Despesa,300.00,Supermercado
+4,Receita,200.00,Freelance
